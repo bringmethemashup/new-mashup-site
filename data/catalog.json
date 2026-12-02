@@ -43881,5 +43881,50 @@
   "dateAdded": "2026-10-27",
   "tempo": 129,
   "key": "G#m"
+ },
+ {
+  "id": "sub-look-what-you-made-me-addicted-to-4m04b",
+  "year": "2026",
+  "audio": {
+   "type": "pcloud",
+   "publicLink": "https://u.pcloud.link/publink/show?code=XZ7mY2JZJ7kSuAkHhRSbGJTGCuvhCQ2lyP9V"
+  },
+  "tempo": 128,
+  "isOwnUpload": true,
+  "sourceSongs": [
+   {
+    "title": "Addicted",
+    "artist": "JISOO"
+   },
+   {
+    "title": "Look What You Made Me Do",
+    "artist": "Taylor Swift"
+   }
+  ],
+  "displayTitle": "Look What You Made Me Addicted To",
+  "mashupArtist": "Bring Me The Mashup",
+  "dateAdded": "2026-11-22"
+ },
+ {
+  "id": "sub-somebody-told-me-hey-boyyy-grtxh",
+  "year": "2026",
+  "audio": {
+   "type": "pcloud",
+   "publicLink": "https://u.pcloud.link/publink/show?code=XZaljWJZSgIRS52JVBY4A4hlNfOywVJUt1lX"
+  },
+  "isOwnUpload": true,
+  "sourceSongs": [
+   {
+    "title": "hey boyyy",
+    "artist": "Slayyyter"
+   },
+   {
+    "title": "Somebody Told Me",
+    "artist": "The Killers"
+   }
+  ],
+  "displayTitle": "Somebody Told Me Hey Boyyy",
+  "mashupArtist": "Bring Me The Mashup",
+  "dateAdded": "2026-11-27"
  }
 ]
