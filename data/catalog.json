@@ -43898,12 +43898,15 @@
    },
    {
     "title": "Look What You Made Me Do",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "bpm": 128,
+    "key": "Am"
    }
   ],
   "displayTitle": "Look What You Made Me Addicted To",
   "mashupArtist": "Bring Me The Mashup",
-  "dateAdded": "2026-11-22"
+  "dateAdded": "2026-11-22",
+  "key": "Fm"
  },
  {
   "id": "sub-somebody-told-me-hey-boyyy-grtxh",
@@ -43920,11 +43923,15 @@
    },
    {
     "title": "Somebody Told Me",
-    "artist": "The Killers"
+    "artist": "The Killers",
+    "bpm": 138,
+    "key": "A♯m"
    }
   ],
   "displayTitle": "Somebody Told Me Hey Boyyy",
   "mashupArtist": "Bring Me The Mashup",
-  "dateAdded": "2026-11-27"
+  "dateAdded": "2026-11-27",
+  "tempo": 136,
+  "key": "A#m"
  }
 ]
