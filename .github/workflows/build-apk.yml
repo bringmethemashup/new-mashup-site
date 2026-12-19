@@ -133,9 +133,16 @@ jobs:
         run: |
           mkdir -p assets
           cp icons/icon-1024.png assets/icon-only.png
-          cp icons/icon-foreground.png assets/icon-foreground.png
-          cp icons/icon-background.png assets/icon-background.png
           npx @capacitor/assets generate --android --iconBackgroundColor '#0e0f13' --splashBackgroundColor '#0e0f13' || echo "icon generation skipped"
+
+      - name: Adaptive launcher icon (Android 8+ ignores the plain icon; replace the foreground layer)
+        run: |
+          RES=android/app/src/main/res
+          for pair in mdpi:108 hdpi:162 xhdpi:216 xxhdpi:324 xxxhdpi:432; do
+            d=${pair%%:*}; s=${pair##*:}
+            convert icons/icon-foreground.png -resize ${s}x${s} -strip $RES/mipmap-$d/ic_launcher_foreground.png
+          done
+          sed -i 's/#FFFFFF/#0e0f13/' $RES/values/ic_launcher_background.xml
 
       - name: Decode signing keystore
         if: ${{ env.HAS_KEYSTORE == 'true' }}
