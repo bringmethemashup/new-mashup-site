@@ -36,7 +36,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22   # Capacitor CLI requires Node >= 22
+          node-version: 24   # Capacitor CLI requires Node >= 24
 
       - uses: actions/setup-java@v4
         with:
