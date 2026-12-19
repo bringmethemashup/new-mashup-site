@@ -133,6 +133,8 @@ jobs:
         run: |
           mkdir -p assets
           cp icons/icon-1024.png assets/icon-only.png
+          cp icons/icon-foreground.png assets/icon-foreground.png
+          cp icons/icon-background.png assets/icon-background.png
           npx @capacitor/assets generate --android --iconBackgroundColor '#0e0f13' --splashBackgroundColor '#0e0f13' || echo "icon generation skipped"
 
       - name: Decode signing keystore
