@@ -138,9 +138,12 @@ jobs:
       - name: Adaptive launcher icon (Android 8+ ignores the plain icon; replace the foreground layer)
         run: |
           RES=android/app/src/main/res
+          IM=$(command -v magick || command -v convert || true)
+          if [ -z "$IM" ]; then sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick; IM=$(command -v magick || command -v convert); fi
+          echo "using $IM"
           for pair in mdpi:108 hdpi:162 xhdpi:216 xxhdpi:324 xxxhdpi:432; do
             d=${pair%%:*}; s=${pair##*:}
-            convert icons/icon-foreground.png -resize ${s}x${s} -strip $RES/mipmap-$d/ic_launcher_foreground.png
+            $IM icons/icon-foreground.png -resize ${s}x${s} -strip $RES/mipmap-$d/ic_launcher_foreground.png
           done
           sed -i 's/#FFFFFF/#0e0f13/' $RES/values/ic_launcher_background.xml
 
